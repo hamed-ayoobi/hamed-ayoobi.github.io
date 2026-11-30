@@ -1,5 +1,5 @@
 window.PUBLICATIONS_DATA = {
-  "generatedAt": "2026-11-29T14:20:28+00:00",
+  "generatedAt": "2026-11-30T17:01:41+00:00",
   "source": "OpenAlex / ORCID",
   "orcid": "0000-0002-5418-6352",
   "scholarUrl": "https://scholar.google.com/citations?user=JDQUWWoAAAAJ&hl=en",
@@ -20,11 +20,11 @@ window.PUBLICATIONS_DATA = {
         "Danila Mascarenhas",
         "Stijn R.J. Mennes",
         "Jakob van Oldenrijk",
-        "Raul Plomp",
+        "Raul G Plomp",
         "Inge H. F. Reininga",
         "Mark S. Rickman",
         "Tjarda N. Tromp",
-        "Michiel H.J. Verhofstad",
+        "M.H.J. Verhofstad",
         "Jean\u2010Paul P.M. de Vries",
         "M.E. Wijffels Mathieu",
         "Zhibin Liao",
@@ -174,7 +174,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Conference paper",
       "url": "https://doi.org/10.24963/kr.2024/83",
       "doi": "https://doi.org/10.24963/kr.2024/83",
-      "openAlexCitations": 67
+      "openAlexCitations": 69
     },
     {
       "title": "Argumentative Interpretable Image Classification",
@@ -246,7 +246,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Conference paper",
       "url": "https://doi.org/10.1109/icra48891.2023.10160927",
       "doi": "https://doi.org/10.1109/icra48891.2023.10160927",
-      "openAlexCitations": 10
+      "openAlexCitations": 11
     },
     {
       "title": "Explain what you see: argumentation-based learning and robotic vision",
@@ -267,7 +267,7 @@ window.PUBLICATIONS_DATA = {
       "authors": [
         "Tomas van der Velde",
         "Hamed Ayoobi",
-        "Kasaei, Hamidreza"
+        "Hamidreza Kasaei"
       ],
       "year": 2022,
       "date": "2022-10-07",
