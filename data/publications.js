@@ -1,5 +1,5 @@
 window.PUBLICATIONS_DATA = {
-  "generatedAt": "2026-12-10T20:57:37+00:00",
+  "generatedAt": "2026-12-11T22:03:11+00:00",
   "source": "OpenAlex / ORCID",
   "orcid": "0000-0002-5418-6352",
   "scholarUrl": "https://scholar.google.com/citations?user=JDQUWWoAAAAJ&hl=en",
@@ -37,23 +37,6 @@ window.PUBLICATIONS_DATA = {
       "label": "Journal article",
       "url": "https://doi.org/10.1016/j.injury.2026.113873",
       "doi": "https://doi.org/10.1016/j.injury.2026.113873",
-      "openAlexCitations": 0
-    },
-    {
-      "title": "From Latent Biomarkers to Clinical Rules: Embedding-Guided Rule Mining and Attribution-Based Translation for Interpretable Tabular Learning",
-      "authors": [
-        "Majid Lotfian Delouee",
-        "Hamed Ayoobi",
-        "Sjors G. J. G. In \u2018t Veld",
-        "Martijn C. Schut"
-      ],
-      "year": 2026,
-      "date": "2026-08-26",
-      "venue": "arXiv",
-      "category": "preprint",
-      "label": "Preprint",
-      "url": "https://doi.org/10.48550/arxiv.2609.22155",
-      "doi": "https://doi.org/10.48550/arxiv.2609.22155",
       "openAlexCitations": 0
     },
     {
@@ -174,7 +157,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Conference paper",
       "url": "https://doi.org/10.24963/kr.2024/83",
       "doi": "https://doi.org/10.24963/kr.2024/83",
-      "openAlexCitations": 70
+      "openAlexCitations": 68
     },
     {
       "title": "Argumentative Interpretable Image Classification",
@@ -206,7 +189,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Conference paper",
       "url": "https://doi.org/10.3233/faia230265",
       "doi": "https://doi.org/10.3233/faia230265",
-      "openAlexCitations": 21
+      "openAlexCitations": 23
     },
     {
       "title": "PySpArX - A Python Library for Generating Sparse Argumentative Explanations for Neural Networks",
@@ -246,7 +229,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Conference paper",
       "url": "https://doi.org/10.1109/icra48891.2023.10160927",
       "doi": "https://doi.org/10.1109/icra48891.2023.10160927",
-      "openAlexCitations": 11
+      "openAlexCitations": 10
     },
     {
       "title": "Explain what you see: argumentation-based learning and robotic vision",
@@ -293,7 +276,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Conference paper",
       "url": "https://doi.org/10.1109/icmla52953.2021.00183",
       "doi": "https://doi.org/10.1109/icmla52953.2021.00183",
-      "openAlexCitations": 14
+      "openAlexCitations": 13
     },
     {
       "title": "Argumentation-Based Online Incremental Learning",
@@ -310,7 +293,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Journal article",
       "url": "https://doi.org/10.1109/tase.2021.3120837",
       "doi": "https://doi.org/10.1109/tase.2021.3120837",
-      "openAlexCitations": 28
+      "openAlexCitations": 27
     },
     {
       "title": "Local-HDP: Interactive open-ended 3D object category recognition in real-time robotic scenarios",
@@ -328,7 +311,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Journal article",
       "url": "https://doi.org/10.1016/j.robot.2021.103911",
       "doi": "https://doi.org/10.1016/j.robot.2021.103911",
-      "openAlexCitations": 16
+      "openAlexCitations": 15
     },
     {
       "title": "Swift distance transformed belief propagation using a novel dynamic label pruning method",
@@ -360,7 +343,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Conference paper",
       "url": "https://doi.org/10.1109/coase.2019.8843207",
       "doi": "https://doi.org/10.1109/coase.2019.8843207",
-      "openAlexCitations": 12
+      "openAlexCitations": 11
     }
   ]
 };
