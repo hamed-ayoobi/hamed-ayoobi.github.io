@@ -1,5 +1,5 @@
 window.PUBLICATIONS_DATA = {
-  "generatedAt": "2026-12-14T22:50:36+00:00",
+  "generatedAt": "2026-12-16T01:18:45+00:00",
   "source": "OpenAlex / ORCID",
   "orcid": "0000-0002-5418-6352",
   "scholarUrl": "https://scholar.google.com/citations?user=JDQUWWoAAAAJ&hl=en",
@@ -109,7 +109,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Conference paper",
       "url": "https://doi.org/10.1145/3715275.3732100",
       "doi": "https://doi.org/10.1145/3715275.3732100",
-      "openAlexCitations": 6
+      "openAlexCitations": 7
     },
     {
       "title": "ProtoArgNet: Interpretable Image Classification with Super-Prototypes and Argumentation",
@@ -174,7 +174,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Conference paper",
       "url": "https://doi.org/10.24963/kr.2024/83",
       "doi": "https://doi.org/10.24963/kr.2024/83",
-      "openAlexCitations": 68
+      "openAlexCitations": 69
     },
     {
       "title": "Argumentative Interpretable Image Classification",
