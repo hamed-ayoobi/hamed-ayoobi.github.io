@@ -1,5 +1,5 @@
 window.PUBLICATIONS_DATA = {
-  "generatedAt": "2026-12-21T13:08:18+00:00",
+  "generatedAt": "2026-12-22T12:46:32+00:00",
   "source": "OpenAlex / ORCID",
   "orcid": "0000-0002-5418-6352",
   "scholarUrl": "https://scholar.google.com/citations?user=JDQUWWoAAAAJ&hl=en",
@@ -25,7 +25,7 @@ window.PUBLICATIONS_DATA = {
         "Mark S. Rickman",
         "Tjarda N. Tromp",
         "M.H.J. Verhofstad",
-        "Jean\u2010Paul P.M. de Vries",
+        "J.P.P.M. de Vries",
         "M.E. Wijffels Mathieu",
         "Zhibin Liao",
         "Frank F. A. IJpma"
