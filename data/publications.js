@@ -1,5 +1,5 @@
 window.PUBLICATIONS_DATA = {
-  "generatedAt": "2026-12-24T12:33:57+00:00",
+  "generatedAt": "2026-12-25T12:20:01+00:00",
   "source": "OpenAlex / ORCID",
   "orcid": "0000-0002-5418-6352",
   "scholarUrl": "https://scholar.google.com/citations?user=JDQUWWoAAAAJ&hl=en",
@@ -148,7 +148,7 @@ window.PUBLICATIONS_DATA = {
       "label": "Preprint",
       "url": "https://doi.org/10.48550/arxiv.2502.15429",
       "doi": "https://doi.org/10.48550/arxiv.2502.15429",
-      "openAlexCitations": 8
+      "openAlexCitations": 9
     },
     {
       "title": "Contestable AI Needs Computational Argumentation",
